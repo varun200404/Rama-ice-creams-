@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#D81B60" />
   <title>Rama Ice Creams — Modern Indian Creamery | Treats Starting at ₹10</title>
   <meta
     name="description"
@@ -26,11 +27,11 @@
   <div class="top-ribbon" role="region" aria-label="Special Offer">
     <div class="top-ribbon__inner">
       <span>🎉 <strong>Bachpan Special:</strong> First Ice Cream Starts at Just <strong>₹10</strong>!</span>
-      <span class="ribbon-dot">•</span>
-      <span>🚚 Free Chilled Delivery Above <strong>₹199</strong></span>
+      <span class="ribbon-dot ribbon-hide-sm">•</span>
+      <span class="ribbon-hide-sm">🚚 Free Chilled Delivery Above <strong>₹199</strong></span>
       <span class="ribbon-dot">•</span>
       <button type="button" class="ribbon-code-btn" data-copy-code="RAMA10" title="Click to copy coupon code">
-        Use Code: <strong>RAMA10</strong> (Click to Copy)
+        Code: <strong>RAMA10</strong>
       </button>
     </div>
   </div>
@@ -734,6 +735,19 @@
       </div>
     </div>
   </footer>
+
+  <!-- MOBILE STICKY BOTTOM BAR -->
+  <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Quick Mobile Actions">
+    <button type="button" class="mobile-sticky-ten" id="mobileTenBtn">
+      <span class="pill-badge">₹10</span> First Treats
+    </button>
+    <button type="button" class="mobile-sticky-cart" id="mobileCartBtn">
+      <span>🛒 <strong id="mobileCartCount">0</strong> Items</span>
+      <span class="mobile-sticky-divider">•</span>
+      <strong id="mobileCartTotal">₹0</strong>
+      <span class="mobile-sticky-cta">View Bag →</span>
+    </button>
+  </div>
 
   <!-- SLIDE-OUT SHOPPING CART DRAWER -->
   <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>

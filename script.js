@@ -196,6 +196,10 @@
   const cartItemsContainer = document.getElementById("cartItemsContainer");
   const cartCountBadge = document.getElementById("cartCountBadge");
   const headerSubtotal = document.getElementById("headerSubtotal");
+  const mobileCartCount = document.getElementById("mobileCartCount");
+  const mobileCartTotal = document.getElementById("mobileCartTotal");
+  const mobileCartBtn = document.getElementById("mobileCartBtn");
+  const mobileTenBtn = document.getElementById("mobileTenBtn");
   const cartSubtotalEl = document.getElementById("cartSubtotal");
   const discountRow = document.getElementById("discountRow");
   const cartDiscountEl = document.getElementById("cartDiscount");
@@ -443,6 +447,8 @@
 
     cartCountBadge.textContent = count;
     headerSubtotal.textContent = formatINR(subtotal);
+    if (mobileCartCount) mobileCartCount.textContent = count;
+    if (mobileCartTotal) mobileCartTotal.textContent = formatINR(subtotal);
     cartSubtotalEl.textContent = formatINR(subtotal);
 
     if (couponApplied && discount > 0) {
@@ -774,6 +780,7 @@
 
   // ---------- 3. MOMENTS TESTIMONIAL SLIDER ----------
   function initMomentsSlider() {
+    const viewport = document.getElementById("momentsViewport");
     const track = document.getElementById("momentsTrack");
     const cards = Array.from(track.children);
     const prevBtn = document.getElementById("momentsPrev");
@@ -808,7 +815,7 @@
       const max = getMaxIndex();
       pageIndex = Math.max(0, Math.min(index, max));
       const cardWidth = cards[0].getBoundingClientRect().width;
-      const gap = 20;
+      const gap = parseFloat(getComputedStyle(track).gap) || 20;
       track.style.transform = `translateX(-${pageIndex * (cardWidth + gap)}px)`;
       renderDots();
     }
@@ -816,6 +823,18 @@
     prevBtn.addEventListener("click", () => updateSlider(pageIndex - 1));
     nextBtn.addEventListener("click", () => updateSlider(pageIndex >= getMaxIndex() ? 0 : pageIndex + 1));
     window.addEventListener("resize", () => updateSlider(pageIndex));
+
+    // Touch swipe support on mobile
+    let touchStartX = 0;
+    viewport.addEventListener("touchstart", (e) => {
+      touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    viewport.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) {
+        updateSlider(dx < 0 ? (pageIndex >= getMaxIndex() ? 0 : pageIndex + 1) : pageIndex - 1);
+      }
+    }, { passive: true });
 
     updateSlider(0);
   }
@@ -843,12 +862,22 @@
     // Mobile menu
     const mobileBtn = document.getElementById("mobileMenuBtn");
     const mainNav = document.getElementById("mainNav");
-    mobileBtn.addEventListener("click", () => {
+    function closeMobileNav() {
+      mainNav.classList.remove("is-open");
+      mobileBtn.setAttribute("aria-expanded", "false");
+    }
+    mobileBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
       const open = mainNav.classList.toggle("is-open");
       mobileBtn.setAttribute("aria-expanded", String(open));
     });
     mainNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => mainNav.classList.remove("is-open"));
+      link.addEventListener("click", closeMobileNav);
+    });
+    document.addEventListener("click", (e) => {
+      if (mainNav.classList.contains("is-open") && !mainNav.contains(e.target) && e.target !== mobileBtn) {
+        closeMobileNav();
+      }
     });
 
     // Category filter clicks
@@ -913,6 +942,17 @@
       setCategory("ten");
       document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
     });
+
+    if (mobileTenBtn) {
+      mobileTenBtn.addEventListener("click", () => {
+        setCategory("ten");
+        document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
+      });
+    }
+
+    if (mobileCartBtn) {
+      mobileCartBtn.addEventListener("click", openCart);
+    }
 
     document.getElementById("addFirstTenTreatBtn").addEventListener("click", () => {
       addToCart("chhotu-vanilla-cone", 1);

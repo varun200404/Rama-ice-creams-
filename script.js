@@ -15,6 +15,8 @@
       badge: "₹10 First Treat!",
       isTen: true,
       bg: "linear-gradient(180deg, #FFF3DB 0%, #FFE4B8 100%)",
+      image: "images/chhotu-vanilla-cone.jpg",
+      imageAlt: "Crispy mini waffle cone with vanilla ice cream dipped in dark chocolate and roasted cashew crunch",
       description: "Our signature ₹10 starter treat! Pure A2 milk vanilla scoop with roasted cashew-choco crunch in a crisp waffle cone.",
       ingredients: "A2 Cow Milk, Madagascan Vanilla, Crisp Wafer, Dark Choco Crunch",
       type: "cone",
@@ -23,13 +25,15 @@
     {
       id: "nimbu-pudina-lolly",
       name: "Nimbu Pudina Ice Lolly",
-      price: 10,
+      price: 15,
       unit: "Icy Stick • 60ml",
       categories: ["ten", "kids"],
-      badge: "₹10 Kids Fave",
-      isTen: true,
+      badge: "₹15 Kids Fave",
+      isTen: false,
       bg: "linear-gradient(180deg, #ECFEF2 0%, #C7F7D8 100%)",
-      description: "Zesty Indian lemon & garden mint popsicle kissed with a playful pinch of kala namak. Refreshing, light & ₹10!",
+      image: "images/nimbu-pudina-lolly.jpg",
+      imageAlt: "Chilled lemon and fresh mint Nimbu Pudina ice lollies on crushed ice with lime slices",
+      description: "Zesty Indian lemon & garden mint popsicle kissed with a playful pinch of kala namak. Refreshing, light & just ₹15!",
       ingredients: "Fresh Kagzi Lemon Juice, Pudina Leaves, Cane Sugar, Pink Salt",
       type: "lolly",
       colors: ["#86EFAC", "#22C55E", "#FDE047"]
@@ -37,13 +41,15 @@
     {
       id: "kala-khatta-stick",
       name: "Kala Khatta Gola Stick",
-      price: 10,
+      price: 20,
       unit: "Desi Stick • 60ml",
       categories: ["ten", "kids"],
-      badge: "₹10 Desi Classic",
-      isTen: true,
+      badge: "₹20 Desi Classic",
+      isTen: false,
       bg: "linear-gradient(180deg, #F5ECFF 0%, #E4D0FF 100%)",
-      description: "Street-style jamun & tangy kokum spiced ice stick that brings back summer school-holiday memories for just ₹10.",
+      image: "images/kala-khatta-stick.jpg",
+      imageAlt: "Deep purple Kala Khatta jamun berry ice popsicles on crushed ice",
+      description: "Street-style jamun & tangy kokum spiced ice stick that brings back summer school-holiday memories for ₹20.",
       ingredients: "Real Jamun Pulp, Roasted Jeera, Black Salt, Kokum Extract",
       type: "lolly",
       colors: ["#A855F7", "#6B21A8", "#F472B6"]
@@ -51,12 +57,14 @@
     {
       id: "aamras-mango-pop",
       name: "Aamras Alphonso Pop",
-      price: 20,
+      price: 25,
       unit: "Real Fruit Bar • 75ml",
       categories: ["kids"],
       badge: "Real Alphonso",
       isTen: false,
       bg: "linear-gradient(180deg, #FFF5E5 0%, #FFD699 100%)",
+      image: "images/aamras-mango-pop.jpg",
+      imageAlt: "Golden Ratnagiri Alphonso mango ice cream bars with fresh mango cubes and mint",
       description: "Silky Ratnagiri Alphonso mango puree churned with fresh cream on a kid-friendly stick.",
       ingredients: "42% Ratnagiri Alphonso Pulp, Fresh Cream, Raw Cane Sugar",
       type: "lolly",
@@ -71,6 +79,8 @@
       badge: "Kids Special",
       isTen: false,
       bg: "linear-gradient(180deg, #FFF0F5 0%, #FFD1E2 100%)",
+      image: "images/gulabo-strawberry-cup.jpg",
+      imageAlt: "Pink strawberry swirl ice cream cup topped with fresh strawberries and rainbow sprinkles",
       description: "Mahabaleshwar strawberries folded into creamy pink ice cream topped with crunchy rainbow sprinkles.",
       ingredients: "Fresh Strawberries, A2 Cream, Natural Beet Tint, Sugar Sprinkles",
       type: "cup",
@@ -80,12 +90,14 @@
       id: "kids-smile-pack",
       name: "Kids' ₹50 Smile Pack (5 Treats)",
       price: 50,
-      unit: "5 × ₹10 Pocket Treats",
+      unit: "5-Treat Box • Save ₹20",
       categories: ["ten", "kids"],
       badge: "Value Combo",
       isTen: true,
       bg: "linear-gradient(180deg, #FFF0E6 0%, #FFD5BF 100%)",
-      description: "2 Chhotu Vanilla Cones, 2 Nimbu Pudina Lollies & 1 Kala Khatta Stick + free Rama sticker sheet!",
+      image: "images/kids-smile-pack.jpg",
+      imageAlt: "Kids 5-treat assortment with two mini sprinkle cones and three colorful fruit ice lollies",
+      description: "2 Chhotu Vanilla Cones, 2 Nimbu Pudina Lollies & 1 Kala Khatta Stick (worth ₹70) + free Rama sticker sheet!",
       ingredients: "Assorted Pure Milk Cones & Real Fruit Icy Lollies",
       type: "combo",
       colors: ["#FB923C", "#F43F5E", "#34D399"]
@@ -99,6 +111,8 @@
       badge: "Signature",
       isTen: false,
       bg: "linear-gradient(180deg, #FFF9E2 0%, #FCE7A2 100%)",
+      image: "images/kesar-pista-scoop.jpg",
+      imageAlt: "Golden saffron Kesar Pista ice cream scoops in a hammered brass bowl with crushed pistachios",
       description: "Pampore saffron threads steeped overnight in thick malai cream and crowned with roasted Iranian pistachios.",
       ingredients: "Kashmiri Kesar, Green Cardamom, Roasted Pistachios, A2 Milk",
       type: "cup",
@@ -107,12 +121,14 @@
     {
       id: "choco-paan-cone",
       name: "Banarasi Choco Paan Cone",
-      price: 60,
+      price: 65,
       unit: "Waffle Cone • 115ml",
       categories: ["scoops"],
       badge: "Modern Indian",
       isTen: false,
       bg: "linear-gradient(180deg, #E9FBF2 0%, #C1EED8 100%)",
+      image: "images/choco-paan-cone.jpg",
+      imageAlt: "Green Banarasi Paan ice cream in a dark chocolate-dipped waffle cone with fennel and rose petals",
       description: "Refreshing sweet Banarasi betel leaf & gulkand ice cream dipped in crackly Belgian dark chocolate.",
       ingredients: "Meetha Paan Leaf, Gulkand, Fennel Seeds, 55% Dark Chocolate",
       type: "cone",
@@ -121,12 +137,14 @@
     {
       id: "malai-matka-kulfi",
       name: "Malai Matka Kulfi",
-      price: 70,
+      price: 75,
       unit: "Terracotta Pot • 120ml",
-      categories: ["kulfi"],
+      categories: ["kulfi", "premium"],
       badge: "Bestseller",
       isTen: false,
       bg: "linear-gradient(180deg, #FDF2E9 0%, #F5D5BC 100%)",
+      image: "images/malai-matka-kulfi.jpg",
+      imageAlt: "Traditional terracotta clay pot filled with creamy Malai Matka Kulfi, almonds, pistachios and rose petals",
       description: "Slow-reduced khoya rabri set inside an authentic earthen clay pot with elaichi, almonds & rose petals.",
       ingredients: "Slow-Simmered Rabri, Green Cardamom, Almonds, Saffron",
       type: "matka",
@@ -137,14 +155,67 @@
       name: "Rose Gulkand Royal Sundae",
       price: 85,
       unit: "Sundae Jar • 150ml",
-      categories: ["scoops", "kulfi"],
+      categories: ["scoops", "kulfi", "premium"],
       badge: "Chef's Favorite",
       isTen: false,
       bg: "linear-gradient(180deg, #FFEBF2 0%, #FFC8DC 100%)",
+      image: "images/rose-gulkand-sundae.jpg",
+      imageAlt: "Glass jar layered with pink Rose Gulkand ice cream, creamy rabri drizzle, cashews and pistachios",
       description: "Double vanilla-rose scoop layered with Pushkar sun-cooked gulkand, rabri drizzle, and caramelized cashews.",
       ingredients: "Damask Rose Gulkand, Thick Rabri, Roasted Cashews, Pistachio Dust",
       type: "cup",
       colors: ["#EC4899", "#FFF1F2", "#F59E0B"]
+    },
+    {
+      id: "shahi-thandai-gelato",
+      name: "Shahi Thandai & Rose Gelato",
+      price: 110,
+      unit: "Royal Bowl • 130ml",
+      categories: ["premium", "scoops"],
+      badge: "Royal Reserve",
+      isTen: false,
+      isPremium: true,
+      bg: "linear-gradient(180deg, #FFF0F3 0%, #FBD6DE 100%)",
+      image: "images/shahi-thandai-gelato.jpg",
+      imageAlt: "Artisanal rose and pistachio thandai gelato scoops in a ceramic bowl with crispy waffle cone",
+      description: "Velvety Banarasi thandai steeped with Damascus rose petals, fennel, cardamom, and roasted Iranian pistachios.",
+      ingredients: "A2 Cream, Rose Petals, Almonds, Melon Seeds, Cardamom, Pistachios",
+      type: "cup",
+      colors: ["#F472B6", "#10B981", "#FDE68A"]
+    },
+    {
+      id: "gold-almond-cones",
+      name: "24K Gold-Leaf Choco Cones (Pack of 4)",
+      price: 135,
+      unit: "4 Gourmet Cones",
+      categories: ["premium", "scoops"],
+      badge: "24K Gold Leaf",
+      isTen: false,
+      isPremium: true,
+      bg: "linear-gradient(180deg, #FBF2E4 0%, #EAD4B4 100%)",
+      image: "images/gold-almond-cones.jpg",
+      imageAlt: "Four gourmet mini waffle cones dipped in Belgian dark chocolate with roasted almonds and edible gold leaf",
+      description: "Four crisp artisanal cones dipped in 55% Belgian dark chocolate, topped with roasted almonds and edible gold leaf.",
+      ingredients: "Belgian Dark Chocolate, A2 Vanilla Bean, Roasted Almonds, Edible Gold Flakes",
+      type: "cone",
+      colors: ["#451A03", "#F59E0B", "#FFF8EB"]
+    },
+    {
+      id: "alphonso-gold-reserve",
+      name: "Alphonso & Saffron Mascarpone",
+      price: 165,
+      unit: "Signature Bowl • 160ml",
+      categories: ["premium", "scoops"],
+      badge: "Chef's Reserve",
+      isTen: false,
+      isPremium: true,
+      bg: "linear-gradient(180deg, #FFF5DB 0%, #FFE09E 100%)",
+      image: "images/alphonso-gold-reserve.jpg",
+      imageAlt: "Ratnagiri Alphonso mango and saffron mascarpone ice cream in earthen bowl and crisp waffle cone",
+      description: "First-harvest Ratnagiri Alphonso mango churned with whipped mascarpone, fresh mango cubes, and garden mint.",
+      ingredients: "Ratnagiri Alphonso Mango, Mascarpone Cream, Pampore Saffron, Fresh Mint",
+      type: "cup",
+      colors: ["#F59E0B", "#FBBF24", "#10B981"]
     },
     {
       id: "sitaphal-tub",
@@ -155,6 +226,8 @@
       badge: "Family Pack",
       isTen: false,
       bg: "linear-gradient(180deg, #F4FCEB 0%, #DCF2C4 100%)",
+      image: "images/sitaphal-tub.jpg",
+      imageAlt: "500ml family tub of creamy Sitaphal custard apple ice cream surrounded by fresh sitaphal fruit",
       description: "Hand-deseeded custard apple pulp folded delicately into rich whipped dairy cream. Serves 5–6!",
       ingredients: "Fresh Custard Apple Pulp, Pure Cream, A2 Milk",
       type: "tub",
@@ -165,14 +238,34 @@
       name: "Belgian Choco & Jaggery Tub",
       price: 240,
       unit: "Family Tub • 500ml",
-      categories: ["tubs"],
+      categories: ["tubs", "premium"],
       badge: "Zero Refined Sugar",
       isTen: false,
+      isPremium: true,
       bg: "linear-gradient(180deg, #F6EDE9 0%, #E2CAC0 100%)",
+      image: "images/belgian-choco-jaggery-tub.jpg",
+      imageAlt: "500ml tub of dark Belgian chocolate ice cream swirled with golden jaggery caramel and hazelnuts",
       description: "Velvety single-origin cocoa sweetened naturally with organic Kolhapur palm jaggery and roasted hazelnut bits.",
       ingredients: "Belgian Cocoa, Organic Jaggery, A2 Cream, Roasted Hazelnuts",
       type: "tub",
       colors: ["#5C2B18", "#92400E", "#FDE68A"]
+    },
+    {
+      id: "shahi-tukda-matka",
+      name: "Royal Shahi Matka Kulfi Trio",
+      price: 295,
+      unit: "3 Terracotta Matkas",
+      categories: ["premium", "kulfi", "tubs"],
+      badge: "Royal Heritage",
+      isTen: false,
+      isPremium: true,
+      bg: "linear-gradient(180deg, #FDF0E6 0%, #F2CDB4 100%)",
+      image: "images/shahi-tukda-matka.jpg",
+      imageAlt: "Three traditional terracotta clay matkas filled with royal saffron almond and pistachio rabri kulfi",
+      description: "Three heirloom terracotta pots brimming with slow-simmered kesar rabri kulfi, roasted almonds, pistachios & rose petals.",
+      ingredients: "Slow-Reduced A2 Khoya, Kashmiri Saffron, Roasted Almonds, Pistachios, Rose Petals",
+      type: "matka",
+      colors: ["#C2410C", "#F59E0B", "#FFF8EB"]
     }
   ];
 
@@ -187,6 +280,7 @@
   const productGrid = document.getElementById("productGrid");
   const categoryFilters = document.getElementById("categoryFilters");
   const flavorSearch = document.getElementById("flavorSearch");
+  const clearSearchBtn = document.getElementById("clearSearchBtn");
   const sortSelect = document.getElementById("sortSelect");
 
   const cartDrawer = document.getElementById("cartDrawer");
@@ -199,7 +293,6 @@
   const mobileCartCount = document.getElementById("mobileCartCount");
   const mobileCartTotal = document.getElementById("mobileCartTotal");
   const mobileCartBtn = document.getElementById("mobileCartBtn");
-  const mobileTenBtn = document.getElementById("mobileTenBtn");
   const cartSubtotalEl = document.getElementById("cartSubtotal");
   const discountRow = document.getElementById("discountRow");
   const cartDiscountEl = document.getElementById("cartDiscount");
@@ -210,6 +303,22 @@
   const couponInput = document.getElementById("couponInput");
   const applyCouponBtn = document.getElementById("applyCouponBtn");
   const proceedCheckoutBtn = document.getElementById("proceedCheckoutBtn");
+
+  // On-Page Cart Section DOM References
+  const sectionCartItems = document.getElementById("sectionCartItems");
+  const sectionCartBadge = document.getElementById("sectionCartBadge");
+  const sectionClearCartBtn = document.getElementById("sectionClearCartBtn");
+  const sectionDeliveryProgressText = document.getElementById("sectionDeliveryProgressText");
+  const sectionDeliveryProgressFill = document.getElementById("sectionDeliveryProgressFill");
+  const sectionCartSubtotal = document.getElementById("sectionCartSubtotal");
+  const sectionDiscountRow = document.getElementById("sectionDiscountRow");
+  const sectionCartDiscount = document.getElementById("sectionCartDiscount");
+  const sectionCartDeliveryFee = document.getElementById("sectionCartDeliveryFee");
+  const sectionCartGrandTotal = document.getElementById("sectionCartGrandTotal");
+  const sectionCouponInput = document.getElementById("sectionCouponInput");
+  const sectionApplyCouponBtn = document.getElementById("sectionApplyCouponBtn");
+  const sectionCheckoutBtn = document.getElementById("sectionCheckoutBtn");
+  const cartQuickAddons = document.getElementById("cartQuickAddons");
 
   const modalBackdrop = document.getElementById("modalBackdrop");
   const modalBody = document.getElementById("modalBody");
@@ -248,7 +357,22 @@
     }, 2800);
   }
 
-  // Bespoke SVG Illustration generator per treat type
+  function getProductPhoto(item, className = "product-photo") {
+    return `<img
+      class="${className}"
+      src="${escapeHTML(item.image)}"
+      alt="${escapeHTML(item.imageAlt || item.name)}"
+      loading="lazy"
+      decoding="async"
+    />`;
+  }
+
+  function syncBodyScrollLock() {
+    const navOpen = document.getElementById("mainNav")?.classList.contains("is-open");
+    const cartOpen = cartDrawer.classList.contains("is-open");
+    const modalOpen = modalBackdrop.classList.contains("is-open");
+    document.body.classList.toggle("is-locked", Boolean(navOpen || cartOpen || modalOpen));
+  }
   function getProductSVG(item) {
     const [c1, c2, c3] = item.colors;
     if (item.type === "cone") {
@@ -354,6 +478,7 @@
           setCategory("all");
           flavorSearch.value = "";
           searchQuery = "";
+          if (clearSearchBtn) clearSearchBtn.hidden = true;
           renderProducts();
         });
       }
@@ -372,13 +497,25 @@
                </div>`
             : `<button type="button" class="add-btn" data-add-id="${item.id}">+ Add</button>`;
 
+        const cardClass = item.isPremium
+          ? "product-card product-card--premium"
+          : item.isTen
+            ? "product-card product-card--ten"
+            : "product-card";
+        const badgeClass = item.isPremium
+          ? "product-badge product-badge--premium"
+          : item.isTen
+            ? "product-badge product-badge--ten"
+            : "product-badge";
+
         return `
-          <article class="product-card ${item.isTen ? "product-card--ten" : ""}">
+          <article class="${cardClass}">
             <div>
-              <div class="product-art" style="background:${item.bg}" data-quick-view="${item.id}" title="Click for flavor details">
-                <span class="product-badge ${item.isTen ? "product-badge--ten" : ""}">${item.badge}</span>
+              <div class="product-art" style="background:${item.bg}" data-quick-view="${item.id}" role="button" tabindex="0" aria-label="View details for ${escapeHTML(item.name)}">
+                ${getProductPhoto(item)}
+                <span class="${badgeClass}">${item.badge}</span>
                 <span class="veg-dot" title="100% Pure Vegetarian"></span>
-                ${getProductSVG(item)}
+                <span class="product-tap-hint" aria-hidden="true">Tap to view</span>
               </div>
               <div class="product-info">
                 <h3>${escapeHTML(item.name)}</h3>
@@ -466,19 +603,44 @@
     // Free delivery progress bar
     const progressPct = Math.min(100, Math.round((subtotal / FREE_DELIVERY_THRESHOLD) * 100));
     deliveryProgressFill.style.width = `${progressPct}%`;
-    if (subtotal >= FREE_DELIVERY_THRESHOLD) {
-      deliveryProgressText.innerHTML = `🎉 Yay! You unlocked <strong>FREE chilled delivery</strong>!`;
-    } else {
-      const remaining = FREE_DELIVERY_THRESHOLD - subtotal;
-      deliveryProgressText.innerHTML = `Add <strong>${formatINR(remaining)}</strong> more for FREE chilled delivery!`;
+    const progressHTML =
+      subtotal >= FREE_DELIVERY_THRESHOLD
+        ? `🎉 Yay! You unlocked <strong>FREE chilled delivery</strong>!`
+        : `Add <strong>${formatINR(FREE_DELIVERY_THRESHOLD - subtotal)}</strong> more for FREE chilled delivery!`;
+
+    deliveryProgressText.innerHTML = progressHTML;
+
+    // Sync On-Page Cart Section
+    if (sectionCartBadge) {
+      sectionCartBadge.textContent = `${count} ${count === 1 ? "Item" : "Items"}`;
     }
+    if (sectionClearCartBtn) sectionClearCartBtn.hidden = entries.length === 0;
+    if (sectionDeliveryProgressFill) sectionDeliveryProgressFill.style.width = `${progressPct}%`;
+    if (sectionDeliveryProgressText) sectionDeliveryProgressText.innerHTML = progressHTML;
+    if (sectionCartSubtotal) sectionCartSubtotal.textContent = formatINR(subtotal);
+    if (sectionDiscountRow && sectionCartDiscount) {
+      if (couponApplied && discount > 0) {
+        sectionDiscountRow.hidden = false;
+        sectionCartDiscount.textContent = `-${formatINR(discount)}`;
+      } else {
+        sectionDiscountRow.hidden = true;
+      }
+    }
+    if (sectionCartDeliveryFee) {
+      sectionCartDeliveryFee.textContent =
+        entries.length === 0 ? "₹0" : deliveryFee === 0 ? "FREE" : formatINR(deliveryFee);
+    }
+    if (sectionCartGrandTotal) sectionCartGrandTotal.textContent = formatINR(grandTotal);
+    if (sectionCheckoutBtn) sectionCheckoutBtn.disabled = entries.length === 0;
+
+    renderQuickAddons();
 
     if (!entries.length) {
       cartItemsContainer.innerHTML = `
         <div class="cart-empty">
           <span>🍦</span>
           <h4>Your Rama Scoop Bag is empty</h4>
-          <p style="font-size:0.86rem; margin-top:0.3rem;">Start with our iconic ₹10 Chhotu Vanilla Cone!</p>
+          <p style="font-size:0.86rem; margin-top:0.3rem;">Start with our ₹10 Chhotu Cone or Royal Reserve treats!</p>
           <button type="button" class="btn-primary-indian" style="margin-top:1rem;" id="quickAddEmptyBtn">
             Add ₹10 Chhotu Cone
           </button>
@@ -487,6 +649,16 @@
       if (quickEmptyBtn) {
         quickEmptyBtn.addEventListener("click", () => addToCart("chhotu-vanilla-cone", 1));
       }
+
+      if (sectionCartItems) {
+        sectionCartItems.innerHTML = `
+          <div class="cart-section__empty">
+            <span>🍨</span>
+            <h3>Your Rama Scoop Cart is waiting</h3>
+            <p>Pick any artisanal scoop, kulfi, or Royal Reserve tub from the menu above or tap a quick favorite below.</p>
+            <a href="#menu" class="btn-primary-indian">Browse Full Menu</a>
+          </div>`;
+      }
       return;
     }
 
@@ -494,9 +666,12 @@
       .map(
         ({ product, qty, lineTotal }) => `
         <div class="cart-item">
-          <div class="cart-item__meta">
-            <h4>${escapeHTML(product.name)}</h4>
-            <span>${formatINR(product.price)} × ${qty}</span>
+          <div class="cart-item__left">
+            <img class="cart-item__thumb" src="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy" decoding="async" />
+            <div class="cart-item__meta">
+              <h4>${escapeHTML(product.name)}</h4>
+              <span>${formatINR(product.price)} × ${qty}</span>
+            </div>
           </div>
           <div class="cart-item__right">
             <strong>${formatINR(lineTotal)}</strong>
@@ -509,18 +684,64 @@
         </div>`
       )
       .join("");
+
+    if (sectionCartItems) {
+      sectionCartItems.innerHTML = entries
+        .map(
+          ({ product, qty, lineTotal }) => `
+          <article class="cart-row-card">
+            <img class="cart-row-card__img" src="${escapeHTML(product.image)}" alt="${escapeHTML(product.name)}" loading="lazy" decoding="async" />
+            <div class="cart-row-card__info">
+              <div class="cart-row-card__top">
+                <h4>${escapeHTML(product.name)}</h4>
+                <button type="button" class="cart-remove-btn" data-remove-id="${product.id}" aria-label="Remove ${escapeHTML(product.name)}">Remove</button>
+              </div>
+              <span class="cart-row-card__unit">${escapeHTML(product.unit)} • ${formatINR(product.price)} each</span>
+              <div class="cart-row-card__bottom">
+                <div class="qty-stepper">
+                  <button type="button" data-qty-delta="-1" data-id="${product.id}" aria-label="Decrease quantity">−</button>
+                  <span>${qty}</span>
+                  <button type="button" data-qty-delta="1" data-id="${product.id}" aria-label="Increase quantity">+</button>
+                </div>
+                <strong class="cart-row-card__total">${formatINR(lineTotal)}</strong>
+              </div>
+            </div>
+          </article>`
+        )
+        .join("");
+    }
+  }
+
+  function renderQuickAddons() {
+    if (!cartQuickAddons) return;
+    const addonIds = ["chhotu-vanilla-cone", "malai-matka-kulfi", "shahi-thandai-gelato", "gold-almond-cones"];
+    const addons = addonIds.map((id) => PRODUCTS.find((p) => p.id === id)).filter(Boolean);
+    cartQuickAddons.innerHTML = addons
+      .map(
+        (item) => `
+        <button type="button" class="cart-addon-chip" data-add-id="${item.id}">
+          <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.name)}" loading="lazy" decoding="async" />
+          <div>
+            <strong>${escapeHTML(item.name)}</strong>
+            <span>${formatINR(item.price)} • + Add</span>
+          </div>
+        </button>`
+      )
+      .join("");
   }
 
   function openCart() {
     cartDrawer.classList.add("is-open");
     cartBackdrop.classList.add("is-open");
     cartDrawer.setAttribute("aria-hidden", "false");
+    syncBodyScrollLock();
   }
 
   function closeCart() {
     cartDrawer.classList.remove("is-open");
     cartBackdrop.classList.remove("is-open");
     cartDrawer.setAttribute("aria-hidden", "true");
+    syncBodyScrollLock();
   }
 
   // ---------- MODALS ----------
@@ -528,26 +749,29 @@
     modalBody.innerHTML = html;
     modalBackdrop.classList.add("is-open");
     modalBackdrop.setAttribute("aria-hidden", "false");
+    syncBodyScrollLock();
   }
 
   function closeModal() {
     modalBackdrop.classList.remove("is-open");
     modalBackdrop.setAttribute("aria-hidden", "true");
+    syncBodyScrollLock();
   }
 
   function openQuickView(id) {
     const item = PRODUCTS.find((p) => p.id === id);
     if (!item) return;
     openModal(`
-      <div style="display:grid; gap:1rem;">
-        <div class="product-art" style="background:${item.bg}; height:210px; margin-bottom:0;">
+      <div class="quick-view-sheet">
+        <div class="modal-photo-wrap" style="background:${item.bg};">
+          ${getProductPhoto(item, "modal-product-photo")}
           <span class="product-badge ${item.isTen ? "product-badge--ten" : ""}">${item.badge}</span>
-          ${getProductSVG(item)}
+          <span class="veg-dot" title="100% Pure Vegetarian"></span>
         </div>
         <div>
-          <h2 id="modalTitle" style="font-family:var(--font-display); font-size:1.65rem;">${escapeHTML(item.name)}</h2>
-          <p style="color:var(--gulab); font-weight:800; font-size:1.35rem; margin:0.25rem 0 0.6rem;">${formatINR(item.price)} <small style="font-size:0.8rem; color:var(--muted); font-weight:600;">(${escapeHTML(item.unit)})</small></p>
-          <p style="color:var(--muted); margin-bottom:0.8rem;">${escapeHTML(item.description)}</p>
+          <h2 id="modalTitle" style="font-family:var(--font-display); font-size:1.55rem; line-height:1.2;">${escapeHTML(item.name)}</h2>
+          <p style="color:var(--gulab); font-weight:800; font-size:1.3rem; margin:0.25rem 0 0.55rem;">${formatINR(item.price)} <small style="font-size:0.8rem; color:var(--muted); font-weight:600;">(${escapeHTML(item.unit)})</small></p>
+          <p style="color:var(--muted); margin-bottom:0.8rem; font-size:0.94rem;">${escapeHTML(item.description)}</p>
           <p style="font-size:0.84rem; background:#fff; padding:0.75rem; border-radius:12px; border:1px solid var(--border);">
             <strong>Crafted With:</strong> ${escapeHTML(item.ingredients)}
           </p>
@@ -574,15 +798,15 @@
       <form class="modal-form" id="checkoutForm">
         <label>
           Full Name
-          <input type="text" required placeholder="e.g. Aarav Verma" />
+          <input type="text" required autocomplete="name" placeholder="e.g. Aarav Verma" />
         </label>
         <label>
           Mobile Number (+91)
-          <input type="tel" required pattern="[0-9+\\s-]{10,15}" placeholder="98765 43210" />
+          <input type="tel" required inputmode="tel" autocomplete="tel" pattern="[0-9+\\s-]{10,15}" placeholder="98765 43210" />
         </label>
         <label>
           Delivery Address &amp; Landmark
-          <textarea rows="2" required placeholder="Flat 402, Marigold Residency, MI Road, Jaipur"></textarea>
+          <textarea rows="2" required autocomplete="street-address" placeholder="Flat 402, Marigold Residency, MI Road, Jaipur"></textarea>
         </label>
         <label>
           Payment Method (INR)
@@ -603,6 +827,8 @@
       const orderId = "RAMA-" + Math.floor(100000 + Math.random() * 900000);
       cart = {};
       couponApplied = false;
+      if (couponInput) couponInput.value = "";
+      if (sectionCouponInput) sectionCouponInput.value = "";
       saveCart();
       renderProducts();
       renderCart();
@@ -862,20 +1088,32 @@
     // Mobile menu
     const mobileBtn = document.getElementById("mobileMenuBtn");
     const mainNav = document.getElementById("mainNav");
+    const navBackdrop = document.getElementById("navBackdrop");
+
     function closeMobileNav() {
       mainNav.classList.remove("is-open");
+      if (navBackdrop) navBackdrop.classList.remove("is-open");
       mobileBtn.setAttribute("aria-expanded", "false");
+      syncBodyScrollLock();
     }
+
     mobileBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       const open = mainNav.classList.toggle("is-open");
+      if (navBackdrop) navBackdrop.classList.toggle("is-open", open);
       mobileBtn.setAttribute("aria-expanded", String(open));
+      syncBodyScrollLock();
     });
+
+    if (navBackdrop) {
+      navBackdrop.addEventListener("click", closeMobileNav);
+    }
+
     mainNav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", closeMobileNav);
     });
     document.addEventListener("click", (e) => {
-      if (mainNav.classList.contains("is-open") && !mainNav.contains(e.target) && e.target !== mobileBtn) {
+      if (mainNav.classList.contains("is-open") && !mainNav.contains(e.target) && !mobileBtn.contains(e.target)) {
         closeMobileNav();
       }
     });
@@ -896,8 +1134,19 @@
 
     flavorSearch.addEventListener("input", (e) => {
       searchQuery = e.target.value;
+      if (clearSearchBtn) clearSearchBtn.hidden = !searchQuery.length;
       renderProducts();
     });
+
+    if (clearSearchBtn) {
+      clearSearchBtn.addEventListener("click", () => {
+        flavorSearch.value = "";
+        searchQuery = "";
+        clearSearchBtn.hidden = true;
+        renderProducts();
+        flavorSearch.focus();
+      });
+    }
 
     sortSelect.addEventListener("change", (e) => {
       sortMode = e.target.value;
@@ -918,6 +1167,17 @@
         return;
       }
 
+      const removeBtn = e.target.closest("[data-remove-id]");
+      if (removeBtn) {
+        const id = removeBtn.dataset.removeId;
+        delete cart[id];
+        saveCart();
+        renderProducts();
+        renderCart();
+        showToast("Removed item from your scoop cart.");
+        return;
+      }
+
       const quickView = e.target.closest("[data-quick-view]");
       if (quickView) {
         openQuickView(quickView.dataset.quickView);
@@ -931,6 +1191,7 @@
           navigator.clipboard.writeText(code).catch(() => {});
         }
         couponInput.value = code;
+        if (sectionCouponInput) sectionCouponInput.value = code;
         couponApplied = true;
         renderCart();
         showToast(`🎉 Coupon ${code} copied & applied (10% OFF)!`);
@@ -938,20 +1199,42 @@
     });
 
     // Quick action buttons
-    document.getElementById("scrollToTenBtn").addEventListener("click", () => {
-      setCategory("ten");
-      document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
-    });
+    if (mobileCartBtn) {
+      mobileCartBtn.addEventListener("click", openCart);
+    }
 
-    if (mobileTenBtn) {
-      mobileTenBtn.addEventListener("click", () => {
-        setCategory("ten");
-        document.getElementById("menu").scrollIntoView({ behavior: "smooth" });
+    if (sectionClearCartBtn) {
+      sectionClearCartBtn.addEventListener("click", () => {
+        cart = {};
+        couponApplied = false;
+        if (couponInput) couponInput.value = "";
+        if (sectionCouponInput) sectionCouponInput.value = "";
+        saveCart();
+        renderProducts();
+        renderCart();
+        showToast("Cleared your scoop cart.");
       });
     }
 
-    if (mobileCartBtn) {
-      mobileCartBtn.addEventListener("click", openCart);
+    function applyCouponCode(rawValue) {
+      const code = rawValue.trim().toUpperCase();
+      if (code === "RAMA10") {
+        couponApplied = true;
+        if (couponInput) couponInput.value = "RAMA10";
+        if (sectionCouponInput) sectionCouponInput.value = "RAMA10";
+        renderCart();
+        showToast("🎉 RAMA10 applied! 10% off your scoops.");
+      } else {
+        showToast("Try coupon code RAMA10 for 10% off!");
+      }
+    }
+
+    if (sectionApplyCouponBtn && sectionCouponInput) {
+      sectionApplyCouponBtn.addEventListener("click", () => applyCouponCode(sectionCouponInput.value));
+    }
+
+    if (sectionCheckoutBtn) {
+      sectionCheckoutBtn.addEventListener("click", openCheckoutModal);
     }
 
     document.getElementById("addFirstTenTreatBtn").addEventListener("click", () => {
@@ -976,16 +1259,7 @@
     closeCartBtn.addEventListener("click", closeCart);
     cartBackdrop.addEventListener("click", closeCart);
 
-    applyCouponBtn.addEventListener("click", () => {
-      const code = couponInput.value.trim().toUpperCase();
-      if (code === "RAMA10") {
-        couponApplied = true;
-        renderCart();
-        showToast("🎉 RAMA10 applied! 10% off your scoops.");
-      } else {
-        showToast("Try coupon code RAMA10 for 10% off!");
-      }
-    });
+    applyCouponBtn.addEventListener("click", () => applyCouponCode(couponInput.value));
 
     proceedCheckoutBtn.addEventListener("click", openCheckoutModal);
     closeModalBtn.addEventListener("click", closeModal);
@@ -995,8 +1269,13 @@
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
+        closeMobileNav();
         closeCart();
         closeModal();
+      }
+      if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-quick-view]")) {
+        e.preventDefault();
+        openQuickView(e.target.dataset.quickView);
       }
     });
 

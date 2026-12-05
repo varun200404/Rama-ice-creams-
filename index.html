@@ -85,22 +85,22 @@
             <span class="logo-name">Rama Ice Creams</span>
             <span class="logo-hindi" lang="hi">रामा</span>
           </div>
-          <span class="logo-tagline">MODERN INDIAN CREAMERY • FROM ₹10</span>
+          <span class="logo-tagline">ARTISANAL INDIAN CREAMERY • EST. 1998</span>
         </div>
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
         <a href="#home" class="nav-link active">Home</a>
-        <a href="#ten-rupee-mania" class="nav-link">₹10 Treats</a>
         <a href="#menu" class="nav-link">Menu</a>
+        <a href="#menu" class="nav-link" data-filter-jump="premium">Royal Reserve</a>
+        <a href="#cart-section" class="nav-link">Your Cart</a>
         <a href="#kids" class="nav-link">Kids Zone</a>
-        <a href="#moments" class="nav-link">Moments</a>
       </nav>
 
       <div class="header-actions">
-        <button type="button" class="btn-outline-pill hide-sm" id="scrollToTenBtn">
-          <span class="pill-badge">₹10</span> First Treat
-        </button>
+        <a href="#cart-section" class="btn-outline-pill hide-sm">
+          <span>Your Bag</span>
+        </a>
         <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open shopping cart">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="9" cy="21" r="1" />
@@ -117,6 +117,7 @@
       </div>
     </div>
   </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 
   <main>
     <!-- 1. BIG HERO BANNER SLIDER -->
@@ -129,6 +130,8 @@
               src="hero-indian-icecream.jpg"
               alt="Royal Kesar Pista, Alphonso Mango and Rose Gulkand scoops in waffle cones and brass bowls"
               class="hero-slide__img"
+              fetchpriority="high"
+              decoding="async"
             />
             <div class="hero-slide__overlay"></div>
             <div class="container hero-slide__content">
@@ -160,7 +163,8 @@
             <img
               src="kids-enjoying-icecream.jpg"
               alt="Happy Indian kids laughing and enjoying colorful mango and strawberry ice cream cones outdoors"
-              class="hero-slide__img"
+              class="hero-slide__img hero-slide__img--kids"
+              decoding="async"
             />
             <div class="hero-slide__overlay hero-slide__overlay--warm"></div>
             <div class="container hero-slide__content">
@@ -193,6 +197,7 @@
               src="banner-kulfi-treats.jpg"
               alt="Traditional Indian terracotta Matka Kulfi, Mango Kulfi sticks and vanilla-chocolate mini cones"
               class="hero-slide__img"
+              decoding="async"
             />
             <div class="hero-slide__overlay"></div>
             <div class="container hero-slide__content">
@@ -280,15 +285,15 @@
         <div class="marquee-content">
           <span>🍦 CHHOTU VANILLA CONE — ₹10</span>
           <span class="m-star">✦</span>
-          <span>🍋 NIMBU PUDINA LOLLY — ₹10</span>
+          <span>🍋 NIMBU PUDINA LOLLY — ₹15</span>
           <span class="m-star">✦</span>
-          <span>🍇 KALA KHATTA GOLA STICK — ₹10</span>
+          <span>🍇 KALA KHATTA GOLA STICK — ₹20</span>
           <span class="m-star">✦</span>
-          <span>🥭 RATNAGIRI ALPHONSO MAGIC</span>
+          <span>🥭 RATNAGIRI ALPHONSO POP — ₹25</span>
           <span class="m-star">✦</span>
-          <span>🌺 ROSE GULKAND ROYAL SUNDAE</span>
+          <span>🌺 ROSE GULKAND ROYAL SUNDAE — ₹85</span>
           <span class="m-star">✦</span>
-          <span>🏺 EARTHEN MATKA KULFI</span>
+          <span>🏺 EARTHEN MATKA KULFI — ₹75</span>
           <span class="m-star">✦</span>
           <span>👧🏽 KIDS' HAPPY ZONE</span>
           <span class="m-star">✦</span>
@@ -296,15 +301,15 @@
         <div class="marquee-content" aria-hidden="true">
           <span>🍦 CHHOTU VANILLA CONE — ₹10</span>
           <span class="m-star">✦</span>
-          <span>🍋 NIMBU PUDINA LOLLY — ₹10</span>
+          <span>🍋 NIMBU PUDINA LOLLY — ₹15</span>
           <span class="m-star">✦</span>
-          <span>🍇 KALA KHATTA GOLA STICK — ₹10</span>
+          <span>🍇 KALA KHATTA GOLA STICK — ₹20</span>
           <span class="m-star">✦</span>
-          <span>🥭 RATNAGIRI ALPHONSO MAGIC</span>
+          <span>🥭 RATNAGIRI ALPHONSO POP — ₹25</span>
           <span class="m-star">✦</span>
-          <span>🌺 ROSE GULKAND ROYAL SUNDAE</span>
+          <span>🌺 ROSE GULKAND ROYAL SUNDAE — ₹85</span>
           <span class="m-star">✦</span>
-          <span>🏺 EARTHEN MATKA KULFI</span>
+          <span>🏺 EARTHEN MATKA KULFI — ₹75</span>
           <span class="m-star">✦</span>
           <span>👧🏽 KIDS' HAPPY ZONE</span>
           <span class="m-star">✦</span>
@@ -323,21 +328,30 @@
             </div>
             <h2>The Iconic ₹10 Mania — Happiness Shouldn’t Wait!</h2>
             <p>
-              Remember running out with a crisp ₹10 note for your favorite ice cream? At <strong>Rama Ice Creams</strong>, our very first ice creams start at <strong>₹10</strong> — crafted with real milk, juicy Indian fruits, and unmistakable desi nostalgia.
+              Remember running out with pocket change for your favorite ice cream? At <strong>Rama Ice Creams</strong>, our menu starts at <strong>₹10</strong> — and every single flavor has its own honest, unique price crafted with real A2 milk and Indian fruits.
             </p>
             <div class="ten-rupee-chips">
-              <div class="ten-chip">
-                <strong>₹10</strong>
-                <span>Chhotu Vanilla Cone</span>
-              </div>
-              <div class="ten-chip">
-                <strong>₹10</strong>
-                <span>Nimbu Pudina Lolly</span>
-              </div>
-              <div class="ten-chip">
-                <strong>₹10</strong>
-                <span>Kala Khatta Stick</span>
-              </div>
+              <button type="button" class="ten-chip" data-quick-view="chhotu-vanilla-cone">
+                <img src="images/chhotu-vanilla-cone.jpg" alt="Chhotu Vanilla Cone" class="ten-chip__thumb" loading="lazy" decoding="async" />
+                <div>
+                  <strong>₹10</strong>
+                  <span>Chhotu Vanilla Cone</span>
+                </div>
+              </button>
+              <button type="button" class="ten-chip" data-quick-view="nimbu-pudina-lolly">
+                <img src="images/nimbu-pudina-lolly.jpg" alt="Nimbu Pudina Lolly" class="ten-chip__thumb" loading="lazy" decoding="async" />
+                <div>
+                  <strong>₹15</strong>
+                  <span>Nimbu Pudina Lolly</span>
+                </div>
+              </button>
+              <button type="button" class="ten-chip" data-quick-view="kala-khatta-stick">
+                <img src="images/kala-khatta-stick.jpg" alt="Kala Khatta Stick" class="ten-chip__thumb" loading="lazy" decoding="async" />
+                <div>
+                  <strong>₹20</strong>
+                  <span>Kala Khatta Stick</span>
+                </div>
+              </button>
             </div>
             <div class="spotlight-actions">
               <button type="button" class="btn-primary-indian" id="addFirstTenTreatBtn">
@@ -353,6 +367,8 @@
               <img
                 src="kids-treats-assortment.jpg"
                 alt="Assortment of Rama Ice Creams ₹10 cones, orange-mango lollies, rose-strawberry and pista scoops"
+                loading="lazy"
+                decoding="async"
               />
               <div class="price-burst">
                 <small>STARTS AT</small>
@@ -384,45 +400,66 @@
 
         <div class="mood-scroller" id="moodScroller" tabindex="0" aria-label="Horizontal flavor mood scroller">
           <button type="button" class="mood-card mood-card--saffron" data-mood-filter="ten">
-            <span class="mood-emoji">🪙</span>
-            <span class="mood-tag">From ₹10</span>
+            <div class="mood-card__media">
+              <img src="images/chhotu-vanilla-cone.jpg" alt="Chhotu Vanilla Crunch Cone" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">🪙 From ₹10</span>
             <h3>₹10 Pocket Treats</h3>
             <p>Cones, Nimbu Lollies &amp; Kala Khatta</p>
           </button>
 
           <button type="button" class="mood-card mood-card--mango" data-mood-filter="kids">
-            <span class="mood-emoji">👧🏽</span>
-            <span class="mood-tag">₹10 – ₹45</span>
+            <div class="mood-card__media">
+              <img src="images/kids-smile-pack.jpg" alt="Kids Happy Scoops and Lollies" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">👧🏽 ₹10 – ₹45</span>
             <h3>Kids' Happy Scoops</h3>
             <p>Sprinkles, Mango Pops &amp; Gulabo Swirls</p>
           </button>
 
           <button type="button" class="mood-card mood-card--pistachio" data-mood-filter="kulfi">
-            <span class="mood-emoji">🏺</span>
-            <span class="mood-tag">Heritage</span>
+            <div class="mood-card__media">
+              <img src="images/malai-matka-kulfi.jpg" alt="Malai Matka Kulfi" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">🏺 Heritage</span>
             <h3>Royal Matka Kulfis</h3>
             <p>Slow-cooked Malai, Kesar &amp; Pista</p>
           </button>
 
           <button type="button" class="mood-card mood-card--rose" data-mood-filter="scoops">
-            <span class="mood-emoji">🌺</span>
-            <span class="mood-tag">Signature</span>
+            <div class="mood-card__media">
+              <img src="images/rose-gulkand-sundae.jpg" alt="Rose Gulkand Royal Sundae" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">🌺 Signature</span>
             <h3>Artisanal Scoops</h3>
-            <p>Rose Gulkand, Meetha Paan &amp; Roasted Almond</p>
+            <p>Rose Gulkand, Meetha Paan &amp; Kesar Pista</p>
           </button>
 
           <button type="button" class="mood-card mood-card--choco" data-mood-filter="tubs">
-            <span class="mood-emoji">🍨</span>
-            <span class="mood-tag">500ml &amp; Boxes</span>
+            <div class="mood-card__media">
+              <img src="images/belgian-choco-jaggery-tub.jpg" alt="Belgian Chocolate and Jaggery Tub" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">🍨 500ml &amp; Boxes</span>
             <h3>Family &amp; Party Tubs</h3>
             <p>Sitaphal, Jaggery Choco &amp; Party Packs</p>
           </button>
 
+          <button type="button" class="mood-card mood-card--mint" data-mood-filter="premium">
+            <div class="mood-card__media">
+              <img src="images/gold-almond-cones.jpg" alt="Royal Reserve Gold-Leaf and Artisanal Ice Creams" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">👑 Luxury</span>
+            <h3>Royal Reserve</h3>
+            <p>24K Gold Cones, Thandai &amp; Shahi Matkas</p>
+          </button>
+
           <button type="button" class="mood-card mood-card--mint" data-mood-filter="all">
-            <span class="mood-emoji">✨</span>
-            <span class="mood-tag">Full Menu</span>
-            <h3>See All 12 Flavors</h3>
-            <p>Sorted from ₹10 upwards</p>
+            <div class="mood-card__media">
+              <img src="kids-treats-assortment.jpg" alt="All 16 Rama Ice Cream Flavors" loading="lazy" decoding="async" />
+            </div>
+            <span class="mood-tag">✨ Full Menu</span>
+            <h3>See All 16 Flavors</h3>
+            <p>From ₹10 Classics to Royal Reserve</p>
           </button>
         </div>
 
@@ -446,8 +483,9 @@
         <!-- Category Filter Bar & Search/Sort -->
         <div class="menu-toolbar">
           <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Ice cream categories">
-            <button type="button" class="filter-pill is-active" data-category="all">All Treats</button>
-            <button type="button" class="filter-pill" data-category="ten">₹10 First Treats</button>
+            <button type="button" class="filter-pill is-active" data-category="all">All Treats (16)</button>
+            <button type="button" class="filter-pill" data-category="premium">👑 Royal Premium</button>
+            <button type="button" class="filter-pill" data-category="ten">Pocket Treats (₹10+)</button>
             <button type="button" class="filter-pill" data-category="kids">Kids Specials</button>
             <button type="button" class="filter-pill" data-category="kulfi">Desi Kulfis</button>
             <button type="button" class="filter-pill" data-category="scoops">Royal Scoops</button>
@@ -457,7 +495,8 @@
           <div class="menu-controls-right">
             <label class="search-box" aria-label="Search flavors">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <input type="search" id="flavorSearch" placeholder="Search mango, ₹10, kulfi..." />
+              <input type="search" id="flavorSearch" placeholder="Search mango, ₹10, kulfi..." enterkeyhint="search" />
+              <button type="button" class="search-clear-btn" id="clearSearchBtn" aria-label="Clear search" hidden>✕</button>
             </label>
             <select id="sortSelect" class="sort-select" aria-label="Sort ice creams">
               <option value="featured">Sort: ₹10 First (Default)</option>
@@ -474,6 +513,88 @@
       </div>
     </section>
 
+    <!-- 5B. ON-PAGE CART & CHILLED CHECKOUT SECTION -->
+    <section class="cart-section" id="cart-section" aria-label="Your Scoop Cart">
+      <div class="container">
+        <div class="cart-section__shell">
+          <div class="cart-section__head">
+            <div>
+              <span class="section-kicker">Chilled Dry-Ice Delivery</span>
+              <h2 class="section-title">Your Rama Scoop Cart</h2>
+            </div>
+            <div class="cart-section__head-actions">
+              <span class="cart-section__pill" id="sectionCartBadge">0 Items</span>
+              <button type="button" class="cart-clear-btn" id="sectionClearCartBtn" hidden>Clear Cart</button>
+            </div>
+          </div>
+
+          <div class="cart-section__progress">
+            <div class="cart-section__progress-row">
+              <p id="sectionDeliveryProgressText">Add <strong>₹199</strong> more for FREE chilled delivery!</p>
+              <span>Free above ₹199</span>
+            </div>
+            <div class="delivery-bar">
+              <div class="delivery-bar__fill" id="sectionDeliveryProgressFill"></div>
+            </div>
+          </div>
+
+          <div class="cart-section__grid">
+            <div class="cart-section__items-col">
+              <div class="cart-section__items" id="sectionCartItems">
+                <!-- Rendered dynamically by script.js -->
+              </div>
+
+              <div class="cart-addons">
+                <span class="cart-addons__title">Quick Add-Ons &amp; Royal Favorites</span>
+                <div class="cart-addons__row" id="cartQuickAddons">
+                  <!-- Rendered dynamically by script.js -->
+                </div>
+              </div>
+            </div>
+
+            <aside class="cart-section__summary" aria-label="Order Summary">
+              <h3>Order Summary</h3>
+              <div class="coupon-row">
+                <input type="text" id="sectionCouponInput" placeholder="Coupon code (try RAMA10)" aria-label="Cart section coupon code" />
+                <button type="button" id="sectionApplyCouponBtn">Apply</button>
+              </div>
+              <button type="button" class="coupon-hint-btn" data-copy-code="RAMA10">
+                🎟️ Tap to apply <strong>RAMA10</strong> for 10% OFF
+              </button>
+
+              <div class="cart-summary-rows">
+                <div class="summary-row">
+                  <span>Item Total</span>
+                  <strong id="sectionCartSubtotal">₹0</strong>
+                </div>
+                <div class="summary-row" id="sectionDiscountRow" hidden>
+                  <span>RAMA10 Discount (10%)</span>
+                  <strong class="text-green" id="sectionCartDiscount">-₹0</strong>
+                </div>
+                <div class="summary-row">
+                  <span>Chilled Dry-Ice Delivery</span>
+                  <strong id="sectionCartDeliveryFee">₹0</strong>
+                </div>
+                <div class="summary-row summary-row--total">
+                  <span>To Pay (INR)</span>
+                  <strong id="sectionCartGrandTotal">₹0</strong>
+                </div>
+              </div>
+
+              <button type="button" class="btn-primary-indian btn-full" id="sectionCheckoutBtn" disabled>
+                Proceed to Chilled Checkout
+              </button>
+
+              <div class="cart-trust-notes">
+                <span>❄️ Packed at -18°C with dry ice</span>
+                <span>💳 UPI • Cards • Cash on Delivery</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 6. ENJOY ICE CREAM KIDS SECTION ("BACHPAN KI KHUSHI") -->
     <section class="kids-section" id="kids">
       <div class="container">
@@ -482,6 +603,8 @@
             <img
               src="kids-enjoying-icecream.jpg"
               alt="Happy Indian kids enjoying mango and strawberry ice cream cones in golden afternoon sunlight"
+              loading="lazy"
+              decoding="async"
             />
             <div class="kids-floating-badge">
               <span>🎈</span>
@@ -525,9 +648,9 @@
 
             <div class="kids-pack-box">
               <div>
-                <span class="pack-label">MOST LOVED COMBO</span>
-                <h3>Kids' ₹50 Smile Pack (5 × ₹10 Treats)</h3>
-                <p>Includes 2 Chhotu Vanilla Cones, 2 Nimbu Lollies &amp; 1 Kala Khatta Stick.</p>
+                <span class="pack-label">MOST LOVED COMBO • SAVE ₹20</span>
+                <h3>Kids' ₹50 Smile Pack (5 Treats)</h3>
+                <p>Includes 2 Chhotu Cones (₹10 ea), 2 Nimbu Lollies (₹15 ea) &amp; 1 Kala Khatta (₹20).</p>
               </div>
               <button type="button" class="btn-primary-indian" id="addKidsComboBtn">
                 Add Pack • ₹50
@@ -546,6 +669,8 @@
             src="banner-kulfi-treats.jpg"
             alt="Rama Matka Kulfi and ice cream celebration spread"
             class="mega-banner__bg"
+            loading="lazy"
+            decoding="async"
           />
           <div class="mega-banner__overlay"></div>
           <div class="mega-banner__content">
@@ -589,7 +714,7 @@
                 <span class="moment-city">Jaipur</span>
               </div>
               <p class="moment-quote">
-                “My 7-year-old twins wait every evening for Rama’s ₹10 Chhotu Vanilla Cone and Nimbu Lolly! Clean ingredients and nostalgic taste.”
+                “My 7-year-old twins wait every evening for Rama’s ₹10 Chhotu Vanilla Cone and ₹15 Nimbu Lolly! Clean ingredients and nostalgic taste.”
               </p>
               <div class="moment-author">
                 <div class="author-avatar">AN</div>
@@ -640,7 +765,7 @@
                 <span class="moment-city">Delhi NCR</span>
               </div>
               <p class="moment-quote">
-                “Starting the menu at ₹10 is genius! My kids feel thrilled buying their own ₹10 Kala Khatta stick while we grab Kesar Pista scoops.”
+                “Starting the menu at ₹10 is genius! My kids feel thrilled buying their own ₹20 Kala Khatta stick while we grab Kesar Pista scoops.”
               </p>
               <div class="moment-author">
                 <div class="author-avatar author-avatar--plum">VK</div>
@@ -705,8 +830,8 @@
 
         <div class="footer-links">
           <h4>Quick Scoops</h4>
-          <a href="#ten-rupee-mania">₹10 First Treats</a>
           <a href="#menu">Full INR Menu</a>
+          <a href="#cart-section">Your Scoop Cart</a>
           <a href="#kids">Kids' Happy Zone</a>
           <a href="#celebrations">Party &amp; Wedding Carts</a>
         </div>
@@ -738,14 +863,14 @@
 
   <!-- MOBILE STICKY BOTTOM BAR -->
   <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Quick Mobile Actions">
-    <button type="button" class="mobile-sticky-ten" id="mobileTenBtn">
-      <span class="pill-badge">₹10</span> First Treats
-    </button>
+    <a href="#menu" class="mobile-sticky-ten">
+      🍨 Menu
+    </a>
     <button type="button" class="mobile-sticky-cart" id="mobileCartBtn">
       <span>🛒 <strong id="mobileCartCount">0</strong> Items</span>
       <span class="mobile-sticky-divider">•</span>
       <strong id="mobileCartTotal">₹0</strong>
-      <span class="mobile-sticky-cta">View Bag →</span>
+      <span class="mobile-sticky-cta">View Cart →</span>
     </button>
   </div>
 
